@@ -1,0 +1,37 @@
+{
+  "tímabil": "2010-2025 árlegt",
+  "mu_p_real": 0.045,
+  "sig_p_real": 0.0515,
+  "mu_pi": 0.0402,
+  "sig_pi": 0.0238,
+  "mu_w_real": 0.0322,
+  "sig_w_real": 0.0235,
+  "mu_i_unindexed": 0.0676,
+  "sig_i_unindexed": 0.02051,
+  "mu_i_indexed": 0.0349,
+  "rho_p_pi": -0.4,
+  "rho_p_w": 0.57,
+  "rho_p_i": -0.39,
+  "gross_rental_yield_2024": 0.0596,
+  "midverd_kr_m2_2024": 756457,
+  "midverd_kr_m2_2025": 782019,
+  "midverd_kr_m2_2026Q1": 794260,
+  "leiga_per_m2_2024": 3760,
+  "median_total_wage_2024_isk_per_month": 880000,
+  "rate_regression": {
+    "unindexed": {
+      "intercept": 2.544,
+      "policy_coef": 0.843,
+      "inflation_coef": -0.005,
+      "r_squared": 0.982,
+      "comment": "Fyrur dashboardið til að áætla óverðtryggða húsnæðislánavexti út frá stýrivöxtum og verðbólgu"
+    },
+    "indexed": {
+      "intercept": 1.908,
+      "policy_coef": 0.4,
+      "inflation_coef": -0.11,
+      "r_squared": 0.966,
+      "comment": "Spá fyrir raun vexti út frá sömu breytum"
+    }
+  }
+}
